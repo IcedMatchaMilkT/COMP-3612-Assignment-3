@@ -1,4 +1,4 @@
-import {readFile} from 'fs/promisers';
+import {readFile} from 'fs/promises';
 /*
     Will read and parse JSON file from data
     Promises to return array
